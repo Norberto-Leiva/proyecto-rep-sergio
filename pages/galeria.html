@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- BOOTSTRAP CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- CSS STYLES -->
+    <link rel="stylesheet" href="../styles/styles.css">
+    <title>Repuestos Sergio / Galería</title>
+</head>
+<body class="pagina">
+    <!-- NAVBAR DE BOOTSTRAP -->
+    <header>
+        <nav class="navbar navbar-expand-lg encabezado">
+            <div class="container-fluid">
+                <a class="navbar-brand logo1-web" href="../index.html">
+                    <img src="../assets/logo1-web.png.jpg" alt="Logo de repuestos Sergio">
+                </a>
+                <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="menuPrincipal">
+                    <ul class="navbar-nav gap-3 text-center">
+                        <li class="nav-item">
+                            <a class="enlace-menu" href="../index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="enlace-menu" href="./nosotros.html">Nosotros</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="enlace-menu" href="./productos.html">Productos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="enlace-menu" href="#">Galería</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="enlace-menu" href="./contacto.html">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="container my-5">
+        <h1 class="titulo-principal mb-3">Nuestra Galería</h1>
+        <p class="titulo-seccion fs-5 mb-5 text-center">Conocé nuestras instalaciones, depósito y el equipo de trabajo</p>
+
+        <!-- CARRUSEL DE BOOTSTRAP -->
+        <div id="carruselGaleria" class="carousel slide mb-5 shadow rounded-4 overflow-hidden" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carruselGaleria" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carruselGaleria" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carruselGaleria" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="../assets/CASAS-DE-REPUESTOS.jpg" class="d-block w-100 object-fit-cover" style="max-height: 450px;" alt="Depósito de repuestos">
+                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded-3 p-2">
+                        <h5>Stock Permanente</h5>
+                        <p>Variedad y disponibilidad inmediata para todas las marcas.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="../assets/taller1.jpg" class="d-block w-100 object-fit-cover" style="max-height: 450px;" alt="Área de taller">
+                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded-3 p-2">
+                        <h5>Taller Especializado</h5>
+                        <p>Equipamiento de diagnóstico y colocación rápida.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="../assets/taller2.jpg" class="d-block w-100 object-fit-cover" style="max-height: 450px;" alt="Mecánica integral">
+                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded-3 p-2">
+                        <h5>Mecánica Integral</h5>
+                        <p>Atención y cuidado detallado en cada vehículo.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carruselGaleria" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carruselGaleria" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+            </button>
+        </div>
+
+        <!-- GRILLA DE FOTOS -->
+        <h2 class="titulo-seccion fs-3 mb-4 text-center">Instalaciones y Trabajos</h2>
+        <div class="row g-4">
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="figura">
+                    <img src="../assets/CASAS-DE-REPUESTOS.jpg" class="img-fluid" alt="Estanterías con repuestos">
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="figura">
+                    <img src="../assets/taller1.jpg" class="img-fluid" alt="Taller mecánico">
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="figura">
+                    <img src="../assets/taller2.jpg" class="img-fluid" alt="Reparaciones y mecánica">
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="figura">
+                    <img src="../assets/taller3.jpg" class="img-fluid" alt="Herramientas y repuestos">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie">
+        <ul class="redes">
+            <li><a href="https://web.whatsapp.com/" target="_blank"><img src="../assets/Sin título.jpg" alt="WhatsApp"></a></li>
+            <li><a href="https://www.instagram.com/" target="_blank"><img src="../assets/logo-insta.png" alt="Logo instagram"></a></li>
+            <li><a href="https://www.facebook.com/?locale=es_LA" target="_blank"><img src="../assets/facebook.png" alt="Logo Facebook"></a></li>
+            <li><a href="https://x.com/?lang=es" target="_blank"><img src="../assets/x-logo.png" alt="Logo X"></a></li>
+        </ul>
+        <p class="texto">Derechos reservados</p>
+        <iframe title="Mapa de ubicación" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13142.870116310653!2d-58.600858!3d-34.5607067!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcb9c540b13901%3A0xbc71b91b6e5fa6bd!2sRepuestos%20Sergio!5e0!3m2!1ses!2sar!4v1793407155712!5m2!1ses!2sar" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </footer>
+
+    <!-- SCRIPT DE BOOTSTRAP -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
