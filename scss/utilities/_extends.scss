@@ -1,0 +1,7 @@
+@use "variables" as *;
+
+%titulo {
+    color: $secundario;
+    font-family: $fuenteSecundaria;
+    font-weight: 700;
+}

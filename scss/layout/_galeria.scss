@@ -1,0 +1,40 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+.contenedorGrilla,
+.contenedorTaller {
+    @include grid(1fr, auto, ("cuadrado1" "cuadrado2" "cuadrado3" "cuadrado4"), 20px, center);
+    padding: 1rem;
+
+    @include desde($escritorio) {
+        @include grid(repeat(3, 1fr), repeat(2, auto), ("cuadrado1 cuadrado2 cuadrado3" ". cuadrado4 ."), null, null);
+    }
+}
+.figura {
+    @include flex(column, null, center, 1rem);
+
+    img {
+        border-radius: 1rem;
+        transition: transform 0.3s ease;
+
+        &:hover {
+            transform: scale(1.05);
+        }
+    }
+}
+
+.imagenUno {
+    grid-area: cuadrado2;
+}
+
+.imagenDos {
+    grid-area: cuadrado1;
+}
+
+.imagenTres {
+    grid-area: cuadrado3;
+}
+
+.imagenCuatro {
+    grid-area: cuadrado4;
+}

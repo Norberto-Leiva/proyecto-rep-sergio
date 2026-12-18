@@ -1,0 +1,25 @@
+@mixin flex($direccion, $justificar, $alinear, $gap) {
+    display: flex;
+    flex-direction: $direccion;
+    justify-content: $justificar;
+    align-items: $alinear;
+    gap: $gap;
+}
+@mixin flex-columna($colum, $separacion) {
+    display: flex;
+    flex-direction: $colum;
+    gap: $separacion;
+}
+@mixin grid($columnas, $filas, $areas, $gap, $alinear) {
+    display: grid;
+    grid-template-columns: $columnas;
+    grid-template-rows: $filas;
+    grid-template-areas: $areas;
+    gap: $gap;
+    place-items: $alinear;
+}
+@mixin desde($ancho) {
+    @media (min-width: $ancho) {
+        @content;
+    }
+}

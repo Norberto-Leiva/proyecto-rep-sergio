@@ -1,0 +1,33 @@
+@use "../utilities/variables" as *;
+
+
+:root {
+  --azul: #{$secundario};
+  --naranja: #{$tercero};
+  --naranja-claro: #{$cuarto};
+  --blanco: #{$quinto};
+  --verde: #{$primario};
+}
+html {
+    font-size: 62.5%;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+.pagina {
+  background-color: $primario;
+  font-family: $fuentePrincipal;
+  font-size: 1.6rem;
+}
+.texto {
+  color: var(--azul);
+  font-family: $fuentePrincipal;
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 1.5;
+  border: 3px var(--blanco) solid;
+  padding: 1rem;
+  border-radius: 25px;
+} 

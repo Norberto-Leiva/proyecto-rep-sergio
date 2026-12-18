@@ -1,0 +1,32 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+.pie {
+    @include flex(row, space-around, center, 2rem);
+    background-color: $secundario;
+    flex-wrap: wrap;
+    margin-top: 4rem;
+    padding: 2rem 5%;
+
+    .texto {
+        color: $quinto;
+
+        &:hover {
+            color: $cuarto;
+        }
+    }
+}
+
+.redes {
+    @include flex(row, null, center, 2rem);
+    list-style: none;
+
+    img {
+        width: 3.2rem;
+    }
+
+    a:hover img,
+    a:focus-visible img {
+        transform: translateY(-0.3rem) scale(1.1);
+    }
+}

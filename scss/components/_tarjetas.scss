@@ -1,0 +1,26 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+.tarjetas {
+    @include flex(null, center, null, 2rem);
+    flex-wrap: wrap;
+
+    &:has(.tarjeta:hover) .tarjeta:not(:hover) {
+        opacity: 0.75;
+    }
+}
+
+.tarjeta {
+    @include flex-columna(column, 1rem);
+    background-color: $quinto;
+    border-radius: 1rem;
+    flex: 1 1 25rem;
+    max-width: 30rem;
+    padding: 2rem;
+    transition: transform 0.2s, box-shadow 0.2s, opacity 0.2s;
+
+    &:hover {
+        transform: translateY(-0.5rem);
+        box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.2);
+    }
+}
