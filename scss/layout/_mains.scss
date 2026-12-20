@@ -1,6 +1,6 @@
 @use "../utilities/variables" as *;
 @use "../utilities/mixins" as *;
-@use "../utilities/extends";
+
 
 .contenido {
     @include flex( column, null , center, 3rem);
@@ -21,22 +21,7 @@
     padding: 2rem;
 }
 
-.titulo-principal {
-    @extend %titulo;
-    font-size: 4rem;
-    text-align: center;
-}
 
-.titulo-seccion {
-    @extend %titulo;
-    font-size: 2.8rem;
-    text-align: center;
-} 
-
-.titulo-articulo {
-    @extend %titulo;
-    font-size: 2.2rem;
-}
 
 .hero {
     display: flex;

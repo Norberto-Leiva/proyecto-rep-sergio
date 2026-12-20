@@ -12,28 +12,3 @@
 
 }
 
-.logo1-web {
-    width: 15rem;
-}
-
-.enlace-menu {
-    color: $tercero;
-    font-family: $fuenteSecundaria;
-    font-size: 1.8rem;
-    font-weight: 700;
-    text-decoration: none;
-
-&:hover {
-    color: $quinto;
-}
-
-&:focus-visible {
-    outline: 3px solid $quinto;
-    outline-offset: 4px;
-    border-radius: 0.5rem;
-}
-
-&:active {
-    color: $cuarto;
-}
-}

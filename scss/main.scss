@@ -3,11 +3,12 @@
 @use "utilities/mixins";
 @use "utilities/extends";
 
-@use "base/fuentes";
+@use "base/tipografia";
 @use "base/reseteo";
 @use "base/base";
 
 @use "layout/header";
+@use "layout/nav"
 @use "layout/mains";
 @use "layout/footer";
 @use "layout/galeria";
