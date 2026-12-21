@@ -1,0 +1,7 @@
+@use "../utilities/variables" as *;
+
+.modal-title {
+    color: $secundario;
+    font-family: $fuenteSecundaria;
+    font-weight: 700;
+}

@@ -1,17 +1,320 @@
-/* Error: expected ";".
- *    ,
- * 11 | @use "layout/nav"
- *    |                  ^
- *    '
- *   scss\main.scss 11:18  root stylesheet */
-
-body::before {
-  font-family: "Source Code Pro", "SF Mono", Monaco, Inconsolata, "Fira Mono",
-      "Droid Sans Mono", monospace, monospace;
-  white-space: pre;
-  display: block;
-  padding: 1em;
-  margin-bottom: 1em;
-  border-bottom: 2px solid black;
-  content: 'Error: expected ";".\a    \2577 \a 11 \2502  @use "layout/nav"\d\a    \2502                   ^\a    \2575 \a   scss\\main.scss 11:18  root stylesheet';
+@import url("https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap");
+.titulo-principal, .titulo-seccion, .titulo-articulo {
+  color: #1f3a5f;
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
 }
+
+.titulo-principal {
+  font-size: 4rem;
+  text-align: center;
+}
+
+.titulo-seccion {
+  font-size: 2.8rem;
+  text-align: center;
+}
+
+.titulo-articulo {
+  font-size: 2.2rem;
+}
+
+.texto {
+  color: #1f3a5f;
+  font-family: "Barlow", sans-serif;
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 1.5;
+  border: 3px #ffffff solid;
+  padding: 1rem;
+  border-radius: 25px;
+}
+.texto:hover {
+  color: #e49c3e;
+}
+
+/* RESET (Box Model) */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --azul: #1f3a5f;
+  --naranja: #e67e22;
+  --naranja-claro: #e49c3e;
+  --blanco: #ffffff;
+  --verde: #0bbe7a;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.pagina {
+  background-color: #0bbe7a;
+  font-family: "Barlow", sans-serif;
+  font-size: 1.6rem;
+}
+
+.encabezado {
+  background-color: #1f3a5f;
+  display: flex;
+  padding: 2rem 5%;
+}
+@media (min-width: 1024px) {
+  .encabezado {
+    flex-direction: row;
+  }
+}
+
+.logo1-web {
+  width: 15rem;
+}
+
+.enlace-menu {
+  color: #e67e22;
+  font-family: "Lato", sans-serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.enlace-menu:hover {
+  color: #ffffff;
+}
+.enlace-menu:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 4px;
+  border-radius: 0.5rem;
+}
+.enlace-menu:active {
+  color: #e49c3e;
+}
+
+.contenido {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+  color: #1f3a5f;
+  padding: 3rem 5% 0;
+}
+
+.imagen-principal {
+  width: 100%;
+  max-width: 60rem;
+  border-radius: 1rem;
+}
+
+.seccion {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  width: 100%;
+  max-width: 90rem;
+  padding: 2rem;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+  padding: 4rem 2rem;
+  background-color: #1f3a5f;
+  border-radius: 2rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+@media (min-width: 1024px) {
+  .hero {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+}
+
+.hero-texto {
+  flex: 1;
+}
+
+.hero-bajada {
+  color: #ffffff;
+  font-size: 1.8rem;
+  line-height: 1.5;
+  margin: 1.5rem 0 2.5rem;
+}
+
+.hero-botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+@media (min-width: 768px) {
+  .hero-botones {
+    justify-content: flex-start;
+  }
+}
+
+.boton-destacado {
+  background-color: #e67e22;
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 1rem 2rem;
+  border-radius: 0.8rem;
+  transition: transform 0.2s ease, opacity 0.2s;
+}
+.boton-destacado:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+.boton-secundario {
+  border: 2px solid #ffffff;
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 1rem 2rem;
+  border-radius: 0.8rem;
+  transition: background-color 0.2s;
+}
+.boton-secundario:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.hero-imagen {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+.hero-imagen img {
+  width: 100%;
+  max-width: 45rem;
+  border-radius: 1.5rem;
+  object-fit: cover;
+}
+
+.pie {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  gap: 2rem;
+  background-color: #1f3a5f;
+  flex-wrap: wrap;
+  margin-top: 4rem;
+  padding: 2rem 5%;
+}
+.pie .texto {
+  color: #ffffff;
+}
+.pie .texto:hover {
+  color: #e49c3e;
+}
+
+.redes {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 2rem;
+  list-style: none;
+}
+.redes img {
+  width: 3.2rem;
+}
+.redes a:hover img,
+.redes a:focus-visible img {
+  transform: translateY(-0.3rem) scale(1.1);
+}
+
+.contenedorGrilla,
+.contenedorTaller {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto;
+  grid-template-areas: "cuadrado1" "cuadrado2" "cuadrado3" "cuadrado4";
+  gap: 20px;
+  place-items: center;
+  padding: 1rem;
+}
+@media (min-width: 1024px) {
+  .contenedorGrilla,
+  .contenedorTaller {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, auto);
+    grid-template-areas: "cuadrado1 cuadrado2 cuadrado3" ". cuadrado4 .";
+  }
+}
+
+.figura {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+.figura img {
+  border-radius: 1rem;
+  transition: transform 0.3s ease;
+}
+.figura img:hover {
+  transform: scale(1.05);
+}
+
+.imagenUno {
+  grid-area: cuadrado2;
+}
+
+.imagenDos {
+  grid-area: cuadrado1;
+}
+
+.imagenTres {
+  grid-area: cuadrado3;
+}
+
+.imagenCuatro {
+  grid-area: cuadrado4;
+}
+
+.tarjetas {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+.tarjetas:has(.tarjeta:hover) .tarjeta:not(:hover) {
+  opacity: 0.75;
+}
+
+.tarjeta {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background-color: #ffffff;
+  border-radius: 1rem;
+  flex: 1 1 25rem;
+  max-width: 30rem;
+  padding: 2rem;
+  transition: transform 0.2s, box-shadow 0.2s, opacity 0.2s;
+}
+.tarjeta:hover {
+  transform: translateY(-0.5rem);
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.2);
+}
+
+.modal-title {
+  color: #1f3a5f;
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+}
+
+/*# sourceMappingURL=style.css.map */
